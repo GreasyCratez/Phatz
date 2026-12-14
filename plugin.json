@@ -1,0 +1,28 @@
+{
+  "name": "Phatz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.1",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Phtz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "PHATZ",
+  "knobs": [
+    { "parameter": 11, "label": "Tube" },
+    { "parameter": 25, "label": "EQ" },
+    { "parameter": 29, "label": "Comp" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 10, "label": "Mech" },
+    { "parameter": 15, "label": "Cutoff" },
+    { "parameter": 34, "label": "Mix" }
+  ],
+  "file32": "VST/phatz-arm32.so",
+  "file64": "VST/phatz-arm64.so",
+  "description": "Band-pass, four distortions, a 33-type filter with its own envelope, flanger, tuned bass EQ and a compressor in a row, two tempo-synced LFOs and an X/Y pad, in the style of a well-loved fattening multi-effect of the 2000s: the same panel, the same signal order and its 403 factory patches knob for knob. Ours: Low Keep, Width, Input, sixteen extra patches and a BENT page of circuit bends.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

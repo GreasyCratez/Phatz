@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "phatz",
+  "kind": "effect",
+  "style": "distortion",
+  "family": "Drive",
+  "tags": ["filter", "multi-fx", "flanger", "compressor", "lfo", "bitcrusher", "circuit-bent"],
+  "clap": ["audio-effect", "distortion", "filter", "multi-effects", "stereo"],
+  "vst3": "Fx|Distortion|Filter"
+}
