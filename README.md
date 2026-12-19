@@ -1,5 +1,7 @@
 # Phatz
 
+![Phatz](docs/screenshots/phatz.png)
+
 A fattening multi-effect for Akai MPC standalones, recreating the panel, the signal order and the factory patches of a
 much-loved one of the 2000s (CamelPhat 3). The big brother of our Crushz. A GreasyCratez recreation: our own code and our own
 drawing, no brand, logo or artwork of the original in the plugin, and not connected with its makers.
